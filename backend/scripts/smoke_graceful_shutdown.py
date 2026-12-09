@@ -1,6 +1,6 @@
 """Linux integration smoke: packaged CLI + disposable MariaDB + actual SIGTERM.
 Run: python3 scripts/smoke_graceful_shutdown.py [backend-directory]
-Requires Docker and JAVA_HOME (Java 24); builds are deliberately separate.
+Requires Docker and JAVA_HOME (Java 25); builds are deliberately separate.
 """
 import os
 from pathlib import Path
