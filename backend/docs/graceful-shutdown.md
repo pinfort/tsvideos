@@ -12,4 +12,4 @@ processor CLI は、協調的な 1 回の起動を所有する。SIGINT / Ctrl-C
 
 この PR と #71 はどちらも FileProcessingPipeline を拡張している。両者を統合する際は、エンコーダ投入前後の明示的なチェックに加えて、QUALITY_CHECK を `history.stage` 経由で維持し、このキャンセルの境界を観測できるようにすること。
 
-`scripts/smoke_graceful_shutdown.py` は、使い捨ての MariaDB コンテナに対して、パッケージ済みの CLI へ実際の SIGTERM を送る (Linux、Docker、Java 24 の `JAVA_HOME`、事前にビルドした jar が必要)。これは手動チェックであり、CI や `./gradlew test` では実行されない。
+`scripts/smoke_graceful_shutdown.py` は、使い捨ての MariaDB コンテナに対して、パッケージ済みの CLI へ実際の SIGTERM を送る (Linux、Docker、Java 25 の `JAVA_HOME`、事前にビルドした jar が必要)。これは手動チェックであり、CI や `./gradlew test` では実行されない。

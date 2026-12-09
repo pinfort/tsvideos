@@ -12,7 +12,7 @@ apply(from = rootDir.resolve("database-schema/runtime-isolation.gradle.kts"))
 apply(from = rootDir.resolve("module-graph.gradle.kts"))
 
 kotlin {
-    jvmToolchain(24)
+    jvmToolchain(25)
 
     compilerOptions {
         freeCompilerArgs.addAll("-Xjsr305=strict", "-Xannotation-default-target=param-property")
